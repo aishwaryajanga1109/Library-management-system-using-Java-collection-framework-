@@ -1,0 +1,2 @@
+# Library-management-system-using-Java-collection-framework-
+The system uses the Java Collection Framework to store and manage library data efficiently. Collections such as ArrayList, HashMap, and HashSet can be used to store books, members, and issued-book records. Main Features Add Books – Add new books to the library. Display Books – View all available books. Search Books – Search books by ID or title. 
